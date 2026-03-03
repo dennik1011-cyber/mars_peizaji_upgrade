@@ -1,0 +1,12 @@
+body {
+    background: linear-gradient(to right, #1c1c1c, #5a0000);
+}
+
+h1 {
+    color: #ff4d4d;
+}
+
+.carousel-item img {
+    max-height: 600px;
+    object-fit: cover;
+}
